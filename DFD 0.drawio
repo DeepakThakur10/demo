@@ -1,0 +1,39 @@
+<mxfile host="app.diagrams.net" modified="2024-04-09T13:42:59.209Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36" etag="YeEBJfQLu5LdovC_jF9x" version="24.2.3" type="device">
+  <diagram name="Page-1" id="q-9z2RlajBQfqCQBZFCe">
+    <mxGraphModel dx="1050" dy="557" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="830" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-10" value="Reservation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Rf2iqnEKLGglbeyPWJLh-2" target="Rf2iqnEKLGglbeyPWJLh-9">
+          <mxGeometry x="0.0345" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-2" value="&lt;h1&gt;Passenger&lt;/h1&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="240" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-17" value="Reserve / Cancel Info&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Rf2iqnEKLGglbeyPWJLh-9" target="Rf2iqnEKLGglbeyPWJLh-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-9" value="&lt;h1&gt;PUNBUS&lt;/h1&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="450" y="190" width="210" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-13" value="Cancellation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.038;entryY=0.298;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Rf2iqnEKLGglbeyPWJLh-2" target="Rf2iqnEKLGglbeyPWJLh-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-14" value="Ticket Info" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.993;entryY=0.869;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Rf2iqnEKLGglbeyPWJLh-9" target="Rf2iqnEKLGglbeyPWJLh-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-15" value="&lt;h1&gt;Admin&lt;/h1&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="900" y="240" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-18" value="Up / Down Bus Info" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.945;entryY=0.254;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Rf2iqnEKLGglbeyPWJLh-15" target="Rf2iqnEKLGglbeyPWJLh-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rf2iqnEKLGglbeyPWJLh-20" value="Passenger Info" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=-0.012;entryY=0.892;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Rf2iqnEKLGglbeyPWJLh-9" target="Rf2iqnEKLGglbeyPWJLh-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
